@@ -1,0 +1,115 @@
+/* JeffVentures network nav bar — shared by every *.jeffventures.org site.
+   Loaded by https://jeffventures.org/nav.js (sites include that one script tag
+   only). Keep this file dependency-free: system fonts, no external assets.
+   Dark bar on purpose so it reads the same on light and dark pages. */
+
+#jv-nav {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: #141414;
+  color: #f2f2f2;
+  border-bottom: 1px solid #2a2a2a;
+  font: 500 13.5px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+#jv-nav .jv-nav-in {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+#jv-nav .jv-nav-in::-webkit-scrollbar {
+  display: none;
+}
+
+#jv-nav a {
+  text-decoration: none;
+}
+
+#jv-nav .jv-brand {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  padding: 9px 10px 9px 2px;
+  margin-right: 4px;
+}
+
+#jv-nav .jv-brand .jv-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #d92323;
+  flex: 0 0 auto;
+}
+
+#jv-nav .jv-brand .jv-play svg {
+  display: block;
+  width: 10px;
+  height: 10px;
+  fill: #fff;
+  margin-left: 1px;
+}
+
+#jv-nav .jv-brand em {
+  font-style: normal;
+  color: #ff5a5a;
+}
+
+#jv-nav .jv-link {
+  flex: 0 0 auto;
+  color: #cfcfcf;
+  padding: 6px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+#jv-nav .jv-link:hover {
+  color: #fff;
+  background: #262626;
+}
+
+#jv-nav .jv-link[aria-current="page"] {
+  background: #d92323;
+  color: #fff;
+  font-weight: 700;
+}
+
+#jv-nav .jv-link[aria-current="page"]:hover {
+  background: #d92323;
+}
+
+#jv-nav .jv-sep {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 18px;
+  background: #2e2e2e;
+  margin: 0 6px;
+}
+
+#jv-nav .jv-label {
+  flex: 0 0 auto;
+  color: #8a8a8a;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  padding: 0 2px 0 4px;
+  white-space: nowrap;
+}
