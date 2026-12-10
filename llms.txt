@@ -1,0 +1,27 @@
+# JeffVentures
+
+> Ski trips, travel adventures, theme parks, concerts & Hawaii — filmed along the way.
+
+JeffVentures is the personal travel-and-video home of Jeff Su. The main site is a single-page hub linking to his videos and his topic subsites. Videos are on YouTube as @jeffventures25, and on TikTok, Instagram, Pinterest, and Threads as @jeffventures25.
+
+## Subsites
+
+- [Videos](https://videos.jeffventures.org): the full video library — ski trips, travel and city adventures, theme parks, concerts, Hawaii.
+- [Shows](https://shows.jeffventures.org): concerts and shows Jeff has seen.
+- [Parks](https://parks.jeffventures.org): theme parks and roller coasters.
+- [Food — JeffEats](https://jeffeats.jeffventures.org): Jeff's restaurant and food picks, from his Yelp Elite and Google Maps Local Guide reviews.
+- [Tahoe ski conditions](https://tahoe.jeffventures.org): snow, lifts, and resort conditions for Lake Tahoe.
+- [Utah ski conditions](https://utah.jeffventures.org): snow, lifts, and resort conditions for Utah.
+- [Colorado ski conditions](https://colorado.jeffventures.org): snow, lifts, and resort conditions for Colorado.
+- [Canada ski conditions](https://canada.jeffventures.org): snow, lifts, and resort conditions for Canada.
+- [Japan ski conditions](https://japan.jeffventures.org): snow, lifts, and resort conditions for Japan.
+- [Ice Coast ski conditions](https://icecoast.jeffventures.org): snow, lifts, and resort conditions for the East Coast.
+
+## Social
+
+- YouTube: https://www.youtube.com/@JeffVentures25
+- TikTok: https://www.tiktok.com/@jeffventures25
+- Instagram: https://www.instagram.com/jeffventures25
+- Pinterest: https://www.pinterest.com/jeffventures25/
+- Threads: https://www.threads.com/@jeffventures25
+- Facebook: https://www.facebook.com/profile.php?id=61597484213899
