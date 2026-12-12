@@ -25,7 +25,8 @@
     'colorado.jeffventures.org': 'colorado',
     'canada.jeffventures.org': 'canada',
     'japan.jeffventures.org': 'japan',
-    'icecoast.jeffventures.org': 'icecoast'
+    'icecoast.jeffventures.org': 'icecoast',
+    'passes.jeffventures.org': 'passes'
   };
 
   // Order is the order shown. { group } renders the "Ski" label + divider.
@@ -40,7 +41,8 @@
     { key: 'colorado', label: 'Colorado', href: 'https://colorado.jeffventures.org' },
     { key: 'canada', label: 'Canada', href: 'https://canada.jeffventures.org' },
     { key: 'japan', label: 'Japan', href: 'https://japan.jeffventures.org' },
-    { key: 'icecoast', label: 'Ice Coast', href: 'https://icecoast.jeffventures.org' }
+    { key: 'icecoast', label: 'Ice Coast', href: 'https://icecoast.jeffventures.org' },
+    { key: 'passes', label: 'Passes', href: 'https://passes.jeffventures.org' }
   ];
 
   function esc(s) {
