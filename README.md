@@ -14,6 +14,7 @@ Ski trips, travel adventures, theme parks, concerts & Hawaii — filmed along th
 
 - YouTube: [@jeffventures25](https://www.youtube.com/@jeffventures25)
 - Instagram / TikTok / Threads / Pinterest: @jeffventures25
+- Bluesky: [@jeffventures.bsky.social](https://bsky.app/profile/jeffventures.bsky.social)
 
 ## Support
 
